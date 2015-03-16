@@ -4,4 +4,6 @@
 
 Документация включает в себя:
 * [[описание задач и цели проекта|https://github.com/dundr/correlation_siem_project/wiki/Задачи-и-цель-проекта,-его-особенности]]
-* [[информация о способе разработке и текущей стадии разработки проекта|https://github.com/dundr/correlation_siem_project/wiki/Разработка-проекта]]
+* [[информацию о способе разработке и текущей стадии разработки проекта|https://github.com/dundr/correlation_siem_project/wiki/Разработка-проекта]]
+* [[информацию о том, как провести анализ результатов работы проекта|https://github.com/dundr/correlation_siem_project/wiki/Анализ-результатов]]
+* [[подробную техническую документацию о проекте|https://github.com/dundr/correlation_siem_project/wiki/Техническая-документация]]
